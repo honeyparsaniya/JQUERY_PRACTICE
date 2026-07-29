@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JQ Effects</title>
+    <style>
+        #success{
+            width: fit-content;
+            padding: 10px;
+            background-color: rgb(32, 185, 32);
+            display: none;
+        }
+        #data{
+            border: 3px solid black;
+            width: fit-content;
+            margin: 20px;
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div id="data">
+        <input type="text" placeholder="Enter Name"><br><br>
+        <input type="password" placeholder="Enter Password"><br><br>
+        <button id="btn">Login</button>
+    </div>
+    <h2 id="success">Login Successfull ! </h2>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script>
+        $(document).ready(function(){
+            $("#btn").click(function(){
+                $("#data").slideUp(2000)
+                $("#success").fadeIn(4000)
+            })
+        })
+    </script>
+</body>
+</html>

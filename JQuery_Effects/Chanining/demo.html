@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <script src="jquery.chained.min.js"></script>
+</head>
+
+<body>
+    <select id="mark" name="mark">
+        <option value="">--</option>
+        <option value="bmw">BMW</option>
+        <option value="audi">Audi</option>
+    </select>
+    <select id="series" name="series">
+        <option value="">--</option>
+        <option value="series-3" data-chained="bmw">3 series</option>
+        <option value="series-5" data-chained="bmw">5 series</option>
+        <option value="series-6" data-chained="bmw">6 series</option>
+        <option value="a3" data-chained="audi">A3</option>
+        <option value="a4" data-chained="audi">A4</option>
+        <option value="a5" data-chained="audi">A5</option>
+    </select>
+    <script>
+        $("#series").chained("#mark");
+    </script>
+</body>
+
+</html>

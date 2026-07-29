@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JQuery HTML</title>
+</head>
+<body>
+    <h2 id="user">
+        Ravi <span>VIP</span>
+        
+    </h2>
+    <button id="btn">Check User</button>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script>
+        $(document).ready(function(){
+            $("#btn").click(function(){
+                let msg = $("#user").html()
+                if(msg.includes("VIP"))
+            {
+                alert("Special Discount applied")
+            }
+            else{
+                alert("normal User")
+            }
+            })
+        })
+    </script>
+</body>
+</html>

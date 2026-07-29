@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Character Count</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    
+</head>
+
+<body>
+
+    <p id="description">
+        This laptop has Intel i5 processor and 16GB RAM.
+    </p>
+
+    <button id="count">Count Characters</button>
+
+    <script>
+
+        $("#count").click(function () {
+
+            let text = $("#description").text();
+
+            alert("Total Characters = " + text.length);
+
+        });
+
+    </script>
+
+</body>
+
+</html>

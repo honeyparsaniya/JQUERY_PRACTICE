@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Secret Code</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+
+<body>
+
+    <h2 id="code">ALPHA-786</h2>
+
+    <button id="btn">Verify Code</button>
+
+    <script>
+
+        $(document).ready(function () {
+
+            $("#btn").click(function () {
+
+                let secret = $("#code").text();
+
+                if (secret == "ALPHA-786") {
+                    alert("Access Granted");
+                }
+                else {
+                    alert("Invalid Code");
+                }
+
+            });
+
+        });
+
+    </script>
+
+</body>
+
+</html>

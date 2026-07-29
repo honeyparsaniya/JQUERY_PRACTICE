@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JQ Effect</title>
+    <style>
+        #msg{
+            color: red;
+            display: none;
+        }
+        #file{
+            border: 2px solid black;
+            padding: 10px;
+            margin: 20px;
+            width: fit-content;
+        }
+    </style>
+</head>
+<body>
+    <div id="file">
+        Project_file.pdf
+    </div>
+    <br>
+    <button id="btn">Delete File</button>
+    <h2 id="msg">File Delete Successfull!</h2>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script>
+        $(document).ready(function(){
+            $("#btn").click(function(){
+                $("#file").fadeOut(500)
+                $("#msg").fadeIn(2000).css("font-weight","bold")
+            })
+        })
+    </script>
+</body>
+</html>
