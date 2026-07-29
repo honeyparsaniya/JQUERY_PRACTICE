@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>jQuery mousedown Example</title>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+</head>
+
+<body>
+
+    <h2 id="msg">Press the button</h2>
+
+    <button id="btn">Press Me</button>
+
+
+    <script>
+
+        $("#btn").mousedown(function(){
+
+            $("#msg").text("Mouse button is being pressed");
+
+        });
+
+    </script>
+
+</body>
+</html>

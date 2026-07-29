@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <style>
+        #notice {
+            display: none;
+            width: 300px;
+            border: 1px solid black;
+            padding: 10px;
+            overflow: hidden;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <button id="show">Show Notice</button>
+    <button id="stop">Stop</button>
+
+    <div id="notice">
+        Annual Function starts at 10:00 AM.
+    </div>
+
+    <script>
+
+        $("#show").click(function () {
+            $("#notice").slideDown(5000);
+        });
+
+        $("#stop").click(function () {
+            $("#notice").stop(true, false);
+        });
+
+    </script>
+
+</body>
+
+</html>

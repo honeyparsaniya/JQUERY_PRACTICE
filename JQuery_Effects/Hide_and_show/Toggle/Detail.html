@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JQ Effect</title>
+    <style>
+        #btn{
+            position:sticky;
+        }
+        #student{
+            position: sticky;
+        }
+    </style>
+</head>
+<body>
+    <h1 id="heading">Student Detail</h1>
+    <div id="student">
+        <p>NAME : Honey</p>
+        <p>Class : IT</p>
+        <p>Batch : C-1</p>
+    </div>
+    <button id="btn">hide/show</button>
+     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script>
+        $(document).ready(function(){
+            $("#btn").click(function(){
+                $("#student").toggle()
+            })
+        })
+    </script>
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Student ID Card</title>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+            margin-top: 50px;
+        }
+
+        #card {
+            width: 250px;
+            border: 2px solid black;
+            padding: 15px;
+            margin: 20px auto;
+            background-color: lightblue;
+        }
+
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>Student ID Card</h2>
+
+    <button id="btn">Show / Hide ID Card</button>
+
+    <div id="card">
+        <h3>ABC College</h3>
+        <p><b>Name:</b> Honey</p>
+        <p><b>Roll No:</b> 101</p>
+        <p><b>Course:</b> BCA</p>
+    </div>
+
+    <script>
+
+        $(document).ready(function () {
+
+            $("#btn").click(function () {
+
+                $("#card").toggle();
+
+            });
+
+        });
+
+    </script>
+
+</body>
+
+</html>

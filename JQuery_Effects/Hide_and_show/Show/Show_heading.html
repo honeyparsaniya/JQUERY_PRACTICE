@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JQ Effects</title>
+    <style>
+        #heading {
+            display: none;
+        }
+
+        #btn {
+            margin-top: 30px;
+            padding: 10px;
+            color: navy;
+            background: lightblue;
+            border: 3px solid navy;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+
+<body>
+    <h2 id="heading">Welcome To my Website</h2>
+    <button id="btn">click to show information</button>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script>
+        $(document).ready(function () {
+            $("#btn").click(function () {
+                $("#heading").show(3000)
+            })
+        })
+    </script>
+</body>
+
+</html>

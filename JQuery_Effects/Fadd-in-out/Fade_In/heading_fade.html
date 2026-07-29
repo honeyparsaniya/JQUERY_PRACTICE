@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JQ effects</title>
+</head>
+<body>
+    <h2 style="display: none;" id="heading">Welcome to JQuery!</h2>
+    <button id="btn">Fade In Heading</button>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script>
+        $(document).ready(function(){
+            $("#btn").click(function(){
+                $("#heading").fadeIn(5000 )
+            })
+        })
+    </script>
+</body>
+</html>

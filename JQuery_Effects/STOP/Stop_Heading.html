@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+<style>
+#box{
+    width:250px;
+    padding:20px;
+    border:1px solid black;
+    display:none;
+    overflow: hidden;
+}
+</style>
+
+</head>
+<body>
+
+<button id="show">Show Panel</button>
+<button id="stop">Stop Animation</button>
+
+<br><br>
+
+<div id="box">
+📚 Welcome to jQuery Practical
+</div>
+
+<script>
+
+$("#show").click(function(){
+    $("#box").slideDown(5000);
+});
+
+$("#stop").click(function(){
+    $("#box").stop();
+});
+
+</script>
+
+</body>
+</html>

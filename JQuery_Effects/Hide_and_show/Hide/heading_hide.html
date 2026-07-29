@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>jq effect</title>
+    <style>
+        h2{
+            color: navy;
+            background: lightblue;
+        }
+        button{
+            margin-top: 50px;
+            justify-content: center;
+            color: navy;
+            background-color: rgb(147, 205, 227);
+            border: 3px solid navy;
+            font-size: 24px;
+            padding: 10px;
+            font-weight: bold;
+            border-radius: 10px;
+
+        }
+    </style>
+</head>
+<body>
+    <h2 id="heading">Welcome to my website!</h2>
+    <button id="btn">hide heading</button>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script>
+        $(document).ready(function(){
+            $("#btn").click(function(){
+                $("#heading").hide(2000)
+            })
+        })
+    </script>
+</body>
+</html>

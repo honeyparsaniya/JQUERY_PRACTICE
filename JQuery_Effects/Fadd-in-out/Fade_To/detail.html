@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+
+<body>
+
+    <div id="profile" style="width:220px;border:2px solid black;padding:10px;">
+        <h3>User Profile</h3>
+        <p>Name : Rahul</p>
+        <p>Status : Online</p>
+    </div>
+
+    <br>
+
+    <button id="btn">Make Dim</button>
+
+    <script>
+        $(document).ready(function () {
+
+            $("#btn").click(function () {
+                $("#profile").fadeTo(1000, 0.3);
+            });
+
+        });
+    </script>
+
+</body>
+
+</html>

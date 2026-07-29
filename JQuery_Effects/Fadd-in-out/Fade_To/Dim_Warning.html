@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+
+<body>
+
+    <div id="warning" style="background:yellow;padding:15px;width:250px;">
+        Warning! Battery is Low.
+    </div>
+
+    <br>
+
+    <button id="btn">Reduce Brightness</button>
+
+    <script>
+        $(document).ready(function () {
+
+            $("#btn").click(function () {
+                $("#warning").fadeTo(1000, 0.2);
+            });
+
+        });
+    </script>
+
+</body>
+
+</html>

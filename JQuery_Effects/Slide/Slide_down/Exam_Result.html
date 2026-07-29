@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <style>
+        #result {
+            display: none;
+            border: 1px solid green;
+            padding: 10px;
+            width: 200px;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <button id="check">Check Result</button>
+
+    <div id="result">
+        Pass <br>
+        Marks : 88/100
+    </div>
+
+    <script>
+
+        $("#check").click(function () {
+
+            $("#result").slideDown();
+
+        });
+
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <style>
+        #menu {
+            display: none;
+            border: 1px solid black;
+            padding: 10px;
+            width: 200px;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <h2>Restaurant</h2>
+
+    <button id="show">View Today's Menu</button>
+
+    <div id="menu">
+        Pizza <br>
+        Burger <br>
+        old Drink
+    </div>
+
+    <script>
+
+        $("#show").click(function () {
+            $("#menu").slideDown();
+        });
+
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <style>
+        #answer {
+            display: none;
+            border: 1px solid black;
+            padding: 10px;
+            width: 300px;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <h3>What is HTML?</h3>
+
+    <button id="faq">Show / Hide Answer</button>
+
+    <div id="answer">
+        HTML is used to create web pages.
+    </div>
+
+    <script>
+
+        $("#faq").click(function () {
+
+            $("#answer").slideToggle();
+
+        });
+
+    </script>
+
+</body>
+
+</html>

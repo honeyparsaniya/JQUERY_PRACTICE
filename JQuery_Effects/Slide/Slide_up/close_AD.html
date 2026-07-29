@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <style>
+        #notice {
+            border: 1px solid red;
+            padding: 10px;
+            width: 250px;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <div id="notice">
+        College will remain closed tomorrow.
+    </div>
+
+    <br>
+
+    <button id="close">Close Notice</button>
+
+    <script>
+
+        $("#close").click(function () {
+
+            $("#notice").slideUp();
+
+        });
+
+    </script>
+
+</body>
+
+</html>

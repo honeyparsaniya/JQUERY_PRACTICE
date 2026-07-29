@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+
+<body>
+
+    <div id="msg" style="background:lightgreen;padding:15px;width:250px;">
+        Login Successful!
+    </div>
+
+    <br>
+
+    <button id="btn">Dismiss Notification</button>
+
+    <script>
+        $(document).ready(function () {
+
+            $("#btn").click(function () {
+                $("#msg").fadeOut(1000);
+            });
+
+        });
+    </script>
+
+</body>
+
+</html>

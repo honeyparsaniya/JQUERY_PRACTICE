@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+</head>
+
+<body>
+
+    <h2>Movie Booking</h2>
+
+    <button id="btn">Show Ticket</button>
+
+    <div id="ticket" style="display:none; border:2px solid black; width:250px; padding:10px; margin-top:10px;">
+        <h3>Movie Ticket</h3>
+        <p>Movie : Avengers</p>
+        <p>Seat : A12</p>
+        <p>Time : 7:00 PM</p>
+    </div>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script>
+        $(document).ready(function () {
+
+            $("#btn").click(function () {
+                $("#ticket").fadeIn(1000);
+            });
+
+        });
+    </script>
+
+</body>
+
+</html>

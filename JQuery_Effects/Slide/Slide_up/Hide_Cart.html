@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <style>
+        #cart {
+            border: 1px solid blue;
+            padding: 10px;
+            width: 200px;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <div id="cart">
+        Shoes <br>
+        T-Shirt <br>
+        Watch
+    </div>
+
+    <br>
+
+    <button id="hide">Hide Cart</button>
+
+    <script>
+
+        $("#hide").click(function () {
+
+            $("#cart").slideUp();
+
+        });
+
+    </script>
+
+</body>
+
+</html>

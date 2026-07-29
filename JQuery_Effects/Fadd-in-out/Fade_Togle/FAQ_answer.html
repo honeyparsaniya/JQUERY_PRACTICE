@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+
+<body>
+
+    <h2>Frequently Asked Question</h2>
+
+    <p><b>What is jQuery?</b></p>
+
+    <button id="btn">Show / Hide Answer</button>
+
+    <p id="answer">
+        jQuery is a JavaScript library used to simplify web development.
+    </p>
+
+    <script>
+        $(document).ready(function () {
+
+            $("#btn").click(function () {
+                $("#answer").fadeToggle(1000);
+            });
+
+        });
+    </script>
+
+</body>
+
+</html>
