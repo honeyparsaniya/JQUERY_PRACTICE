@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+    <title>is() User Defined</title>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+</head>
+<body>
+
+<h2>Select User</h2>
+
+<select id="user">
+    <option class="admin">Admin</option>
+    <option>Student</option>
+    <option>Teacher</option>
+    <option class="admin">Manager</option>
+</select>
+
+<br><br>
+
+<button id="btn">Check Admin</button>
+
+<script>
+
+$(document).ready(function(){
+
+    $("#btn").click(function(){
+
+        if($("#user option:selected").is(".admin"))
+        {
+            alert("Admin Access Granted");
+        }
+        else
+        {
+            alert("Normal User");
+        }
+
+    });
+
+});
+
+</script>
+
+</body>
+</html>

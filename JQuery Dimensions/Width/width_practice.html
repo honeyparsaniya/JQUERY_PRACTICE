@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>jQuery Dimensions</title>
+
+    
+
+    <style>
+        #box {
+            width: 200px;
+            height: 100px;
+            padding: 20px;
+            border: 5px solid black;
+            margin: 30px;
+            background: lightblue;
+        }
+
+        button {
+            margin: 5px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div id="box">
+        Hello jQuery
+    </div>
+
+    <br>
+
+    <button id="btn1">Width</button>
+    <button id="btn2">Inner Width</button>
+    <button id="btn3">Outer Width</button>
+    <button id="btn4">Outer Width(True)</button>
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    
+
+    <script>
+
+        $("#btn1").click(function () {
+
+            alert($("#box").width());
+
+        });
+
+        $("#btn2").click(function () {
+
+            alert($("#box").innerWidth());
+
+        });
+
+        $("#btn3").click(function () {
+
+            alert($("#box").outerWidth());
+
+        });
+
+        $("#btn4").click(function () {
+
+            alert($("#box").outerWidth(true));
+
+        });
+
+    </script>
+
+</body>
+
+</html>

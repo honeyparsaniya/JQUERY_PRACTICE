@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>jQuery Siblings</title>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <style>
+
+        #menu{
+            width:300px;
+            border:2px solid black;
+            padding:15px;
+        }
+
+        p{
+            padding:10px;
+            border:1px solid gray;
+            margin:5px;
+        }
+
+    </style>
+
+</head>
+<body>
+
+<div id="menu">
+
+    <p>Home</p>
+
+    <p>Gallery</p>
+
+    <p id="current">About</p>
+
+    <p>Services</p>
+
+    <p>Contact</p>
+
+</div>
+
+<br>
+
+<button>Click Here</button>
+
+<script>
+
+$("button").click(function(){
+
+    $("#current").nextUntil(":last").css({
+        "background":"yellow",
+        "color":"red"
+    });
+
+});
+
+</script>
+
+</body>
+</html>

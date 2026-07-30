@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JQ html</title>
+    <style>
+        #honey {
+            border: 2px solid red;
+            padding: 10px;
+            margin: 10px;
+            width: 200px;
+            height: 100px;
+        }
+
+        #happy {
+            border: 2px solid blue;
+            padding: 10px;
+            margin: 10px;
+            width: 200px;
+            height: 100px;
+        }
+    </style>
+
+</head>
+
+<body>
+    <div id="honey">
+        <h2>honey parsaniya</h2>
+        <p>7th IT</p>
+    </div>
+    <div id="happy">
+        <h2>Happy Zalavadiya</h2>
+        <p>CA learning</p>
+    </div>
+    <button id="btn">click to empty box</button>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script>
+        $(document).ready(function () {
+            $("#btn").click(function () {
+                $("#honey").empty()
+            })
+        })
+    </script>
+</body>
+
+</html>

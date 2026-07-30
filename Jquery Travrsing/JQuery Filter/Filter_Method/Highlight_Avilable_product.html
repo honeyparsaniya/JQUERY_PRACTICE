@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JQuery</title>
+    <style>
+        p{
+            width: fit-content;
+        }
+    </style>
+</head>
+<body>
+    <h2>Products</h2>
+
+    <p class="av">Laptop</p>
+    <p class="av">Mobile</p>
+    <p>TabLate</p>
+    <p class="av">Smart Watch</p>
+    <p>mouse</p>
+    <p class="av">TV</p>
+
+    <button id="btn">Show Available Product</button>
+     <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script>
+        $(document).ready(function(){
+            $("#btn").click(function(){
+                $("p").filter(".av").css("background-color","yellow")
+            })
+        })
+    </script>
+</body>
+</html>

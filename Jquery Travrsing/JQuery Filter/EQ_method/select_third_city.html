@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JQuery</title>
+</head>
+<body>
+    <h2>popular city</h2>
+
+    <ul>
+        <li>Ahemdabad</li>
+        <li>surat</li>
+        <li>rajkot</li>
+        <li>porbandar</li>
+        <li>Bhavnagar</li>
+    </ul>
+    <button id="btn">select porbandar</button>
+     <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+     <script>
+        $(document).ready(function(){
+            $("#btn").click(function(){
+                $("li").eq(3).css("background-color","yellow")
+            })
+        })
+     </script>
+
+
+
+</body>
+</html>

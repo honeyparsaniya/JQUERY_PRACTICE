@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+    <title>is() Method</title>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+</head>
+<body>
+
+<h2>Create Account</h2>
+
+<input type="checkbox" id="terms">
+<label for="terms">I Accept Terms & Conditions</label>
+
+<br><br>
+
+<button id="btn">Register</button>
+
+<script>
+
+$(document).ready(function(){
+
+    $("#btn").click(function(){
+
+        if($("#terms").is(":checked"))
+        {
+            alert("Registration Successful!");
+        }
+        else
+        {
+            alert("Please Accept Terms & Conditions.");
+        }
+
+    });
+
+});
+
+</script>
+
+</body>
+</html>

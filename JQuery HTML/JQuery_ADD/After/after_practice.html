@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JQ html</title>
+</head>
+<body>
+    <h2 id="msg">after method in jQuery</h2>
+    <button id="btn">click to add</button>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script>
+        $(document).ready(function(){
+            $("#btn").click(function(){
+                $("#msg").after("<h2>hello Honey</h2>")
+            })
+        })
+    </script>
+
+</body>
+</html>

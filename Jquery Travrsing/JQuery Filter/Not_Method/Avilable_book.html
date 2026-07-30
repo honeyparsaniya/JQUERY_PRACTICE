@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JQuery</title>
+</head>
+
+<body>
+    <h2>Book List</h2>
+
+    <p>Java Programing</p>
+    <p class="sold">python</p>
+    <p>css</p>
+    <p class="sold">Data Science</p>
+
+    <button id="btn">Show Avilable Boook</button>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script>
+        $(document).ready(function () {
+            $("#btn").click(function () {
+                $("p").not(".sold").css("background-color", "lightgreen")
+            })
+
+        })
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>children() Example</title>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <style>
+        #student {
+            width: 300px;
+            border: 2px solid black;
+            padding: 15px;
+        }
+
+        h2,
+        p,
+        button {
+            margin: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div id="student">
+
+        <h2>Student Profile</h2>
+
+        <p>Name : Harnil</p>
+
+        <button>Edit Profile</button>
+
+        <div>
+            <span>Status : Active</span>
+        </div>
+
+    </div>
+
+    <br>
+
+    <button id="show">Highlight Direct Children</button>
+
+    <script>
+
+        $("#show").click(function () {
+
+            $("#student").children().css({
+                "background": "yellow",
+                "border": "2px solid red"
+            });
+
+        });
+
+    </script>
+
+</body>
+
+</html>

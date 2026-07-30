@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JQ html</title>
+</head>
+<body>
+    <div id="text">
+        <p>hello honey.</p>
+    </div>
+    <button id="btn">click to append</button>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script>
+        $(document).ready(function(){
+            $("#btn").click(function(){
+                $("#text").append("<h2>this value is appended.</h2>")
+            })
+        })
+    </script>
+    
+</body>
+</html>

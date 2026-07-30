@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JQuery</title>
+</head>
+<body>
+    <h2>Product price</h2>
+
+    <p>Keyboad - 1500/-</p>
+    <p>Mouse - 300/-</p>
+    <p>monitor - 50000/-</p>
+    <p>Speaker - 4000/-</p>
+    <button id="btn">Apply Discount</button>
+     <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script>
+        $(document).ready(function(){
+            $("#btn").click(function(){
+                $("p").first().text("Keybord - 1000/-")
+            })
+        })
+    </script>
+</body>
+</html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JQuery</title>
+</head>
+<body>
+    <h2>Student list</h2>
+    
+    <ul>
+        <li>Honey</li>
+        <li>bansi</li>
+        <li>happy</li>
+        <li>astha</li>
+        <li>dharm</li>
+    </ul>
+
+    Enter Student Index(0 - 4):
+    <input type="number" id="index">
+    <button id="btn">Highlight Student</button>
+     <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script>
+        $(document).ready(function(){
+            $("#btn").click(function(){
+                var i = $("#index").val()
+                $("li").css("background-color","")
+                $("li").eq(i).css("background-color","yellow")
+
+            })
+        })
+    </script>
+</body>
+</html>
